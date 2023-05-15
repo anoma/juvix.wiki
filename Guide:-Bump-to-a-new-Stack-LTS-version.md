@@ -6,6 +6,7 @@ Use the checklist below as a guide:
 - [ ] Update Linux Github Action workflow in `.github/workflows/linux-static-binary.yaml` and adjust `docker/Dockerfile-ghc-alpine-9.2.7`
 - [ ] Revise GHC/Stack/Cabal versions in `.devcontainer/Dockerfile`
 - [ ] Refresh Cabal configuration in `cabal-project`
+- [ ] Update the nightly release workflow, [example change](https://github.com/anoma/juvix-nightly-builds/commit/71fb347757ca3a656909c94448f878b8393f81ae)
 
 To check which GHC versions are supported by HLS:
 
