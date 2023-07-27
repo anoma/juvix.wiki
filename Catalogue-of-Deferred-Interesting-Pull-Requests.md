@@ -1,4 +1,4 @@
-The following list compiles noteworthy pull requests that, despite falling significantly behind the main branch and not being an immediate priority, represent insightful contributions to our project. The intent is to maintain a record of these valuable initiatives, enabling us to revisit and potentially integrate these changes when time and priorities permit.
+Here is a list of pull requests that we decided not to merge for various reasons. Some of them were not possible at the time, others were too far behind the main branch, and some were just not a priority. Despite this, we believe these contributions are valuable and worth keeping track of. We can revisit them in the future and potentially integrate them when time and priorities allow.
 
 - [#2241 Experimental VM-based compilation to VampIR](https://github.com/anoma/juvix/pull/2241)
 - [#1857 Add the tracing library and the sexp library to the project](https://github.com/anoma/juvix/pull/1979)
