@@ -6,3 +6,4 @@ Here is a list of pull requests that we decided not to merge for various reasons
 - [#1816 Allow match branches to have different number of arguments](https://github.com/anoma/juvix/pull/1816)
 - [#2482 Use DisjointSet to unify variables](https://github.com/anoma/juvix/pull/2482)
 - [#2264 zkLLVM integration](https://github.com/anoma/juvix/pull/2264)
+- [Integrate Geb v0.6.0 into Juvix CI](https://github.com/anoma/juvix/pull/2544)
